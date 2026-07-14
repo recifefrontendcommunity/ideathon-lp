@@ -1,0 +1,790 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ideathon RFEC 2026 | IA & Acessibilidade Digital</title>
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo" id="nav-logo">
+        <span style="font-size: 1.5rem; font-weight: 800; color: var(--primary);">RFEC</span>
+      </a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <div class="nav-menu" id="nav-menu">
+        <a href="#sobre" class="nav-link">Sobre</a>
+        <a href="#tema" class="nav-link">Tema</a>
+        <a href="#objetivos" class="nav-link">Objetivos</a>
+        <a href="#criterios" class="nav-link">Avaliação</a>
+        <a href="#programacao" class="nav-link">Programação</a>
+        <a href="#faq" class="nav-link">FAQ</a>
+        <a href="#inscricao" class="btn btn-primary nav-cta">Inscreva-se</a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+      <div class="hero-container">
+        <div class="hero-content fade-in-up">
+          <span class="hero-badge">Inscrições Abertas</span>
+          <h1 class="hero-title">Ideathon <br><span class="text-gradient">RFEC 2026</span></h1>
+          <p class="hero-subtitle">
+            Uma maratona de ideias, inovação e colaboração para criar soluções que geram impacto.
+          </p>
+          <p class="hero-description">
+            Vem aí o Ideathon RFEC 2026! Uma maratona de ideias, inovação e muita colaboração está chegando para reunir pessoas que querem criar soluções, aprender na prática e fazer conexões incríveis.
+          </p>
+          <div class="hero-info-pills">
+            <div class="info-pill">
+              <svg class="pill-icon" viewBox="0 0 24 24" width="20" height="20">
+                <rect x="3" y="4" width="18" height="18" rx="2" ry="2" fill="none" stroke="currentColor" stroke-width="2"/>
+                <line x1="16" y1="2" x2="16" y2="6" stroke="currentColor" stroke-width="2"/>
+                <line x1="8" y1="2" x2="8" y2="6" stroke="currentColor" stroke-width="2"/>
+                <line x1="3" y1="10" x2="21" y2="10" stroke="currentColor" stroke-width="2"/>
+              </svg>
+              <span>31 de Julho de 2026</span>
+            </div>
+            <div class="info-pill">
+              <svg class="pill-icon" viewBox="0 0 24 24" width="20" height="20">
+                <circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/>
+                <polyline points="12 6 12 12 16 14" fill="none" stroke="currentColor" stroke-width="2"/>
+              </svg>
+              <span>09h às 18h</span>
+            </div>
+          </div>
+          <div class="hero-actions">
+            <a href="#inscricao" class="btn btn-primary btn-lg">Quero Participar</a>
+            <a href="#sobre" class="btn btn-outline btn-lg">Saiba Mais</a>
+          </div>
+        </div>
+        <div class="hero-illustration fade-in-up">
+          <img src="image.png" alt="Ideathon RFEC 2026" class="float-element" style="max-width: 100%; height: auto; border-radius: var(--radius-md);">
+        </div>
+      </div>
+    </section>
+
+    <!-- COUNTDOWN SECTION -->
+    <section class="countdown-section">
+      <div class="container">
+        <h3 class="countdown-heading">O cronômetro está correndo!</h3>
+        <p class="countdown-sub">Garanta a sua vaga antes que o tempo acabe. O Ideathon começa em:</p>
+        <div class="countdown-container" id="countdown">
+          <div class="countdown-item">
+            <span class="countdown-number" id="days">00</span>
+            <span class="countdown-label">Dias</span>
+          </div>
+          <div class="countdown-item">
+            <span class="countdown-number" id="hours">00</span>
+            <span class="countdown-label">Horas</span>
+          </div>
+          <div class="countdown-item">
+            <span class="countdown-number" id="minutes">00</span>
+            <span class="countdown-label">Minutos</span>
+          </div>
+          <div class="countdown-item">
+            <span class="countdown-number" id="seconds">00</span>
+            <span class="countdown-label">Segundos</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE O EVENTO -->
+    <section class="section sobre-section" id="sobre">
+      <div class="container">
+        <div class="grid grid-2-cols align-center">
+          <div class="sobre-content fade-in-up">
+            <span class="section-badge">Sobre o Evento</span>
+            <h2 class="section-title">O que é o <span class="text-gradient">Ideathon RFEC</span>?</h2>
+            <p class="section-paragraph font-lg">
+              O Ideathon RFEC é um evento voltado para estudantes, desenvolvedores, designers, profissionais e entusiastas que desejam resolver problemas reais através da tecnologia.
+            </p>
+            <p class="section-paragraph">
+              Durante um dia inteiro, os participantes formarão equipes para criar soluções inovadoras, desenvolver protótipos e apresentar suas ideias para uma banca avaliadora.
+            </p>
+            <p class="section-paragraph">
+              Mais do que uma competição, o evento promove aprendizado prático acelerado, networking de qualidade com profissionais da área e colaboração multidisciplinar ativa.
+            </p>
+          </div>
+          <div class="sobre-cards grid grid-2-cols fade-in-up">
+            <div class="sobre-feature-card">
+              <div class="feature-icon-wrapper">
+                <svg viewBox="0 0 24 24" width="24" height="24">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" fill="none" stroke="currentColor" stroke-width="2"/>
+                  <circle cx="9" cy="7" r="4" fill="none" stroke="currentColor" stroke-width="2"/>
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87" fill="none" stroke="currentColor" stroke-width="2"/>
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75" fill="none" stroke="currentColor" stroke-width="2"/>
+                </svg>
+              </div>
+              <h4>Equipes Diversas</h4>
+              <p>Forme times com no mínimo 3 pessoas de diferentes áreas para somar perspectivas.</p>
+            </div>
+            <div class="sobre-feature-card">
+              <div class="feature-icon-wrapper">
+                <svg viewBox="0 0 24 24" width="24" height="24">
+                  <polygon points="12 2 2 7 12 12 22 7 12 2" fill="none" stroke="currentColor" stroke-width="2"/>
+                  <polyline points="2 17 12 22 22 17" fill="none" stroke="currentColor" stroke-width="2"/>
+                  <polyline points="2 12 12 17 22 12" fill="none" stroke="currentColor" stroke-width="2"/>
+                </svg>
+              </div>
+              <h4>Mentoria Ativa</h4>
+              <p>Especialistas estarão disponíveis para guiar o desenvolvimento do projeto.</p>
+            </div>
+            <div class="sobre-feature-card">
+              <div class="feature-icon-wrapper">
+                <svg viewBox="0 0 24 24" width="24" height="24">
+                  <circle cx="12" cy="8" r="7" fill="none" stroke="currentColor" stroke-width="2"/>
+                  <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88" fill="none" stroke="currentColor" stroke-width="2"/>
+                </svg>
+              </div>
+              <h4>Premiação</h4>
+              <p>Em breve...</p>
+            </div>
+            <div class="sobre-feature-card">
+              <div class="feature-icon-wrapper">
+                <svg viewBox="0 0 24 24" width="24" height="24">
+                  <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z" fill="none" stroke="currentColor" stroke-width="2"/>
+                  <polyline points="3.27 6.96 12 12.01 20.73 6.96" fill="none" stroke="currentColor" stroke-width="2"/>
+                  <line x1="12" y1="22.08" x2="12" y2="12" stroke="currentColor" stroke-width="2"/>
+                </svg>
+              </div>
+              <h4>Networking</h4>
+              <p>Conecte-se com patrocinadores, mentores e colegas talentosos do ecossistema.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TEMA DO DESAFIO -->
+    <section class="section tema-section" id="tema">
+      <div class="container">
+        <div class="text-center max-w-700 mx-auto fade-in-up">
+          <span class="section-badge badge-purple">O Grande Desafio</span>
+          <h2 class="section-title">Como a Inteligência Artificial pode promover <span class="text-gradient">acessibilidade</span> no mundo digital?</h2>
+          <p class="section-paragraph font-lg text-muted">
+            A Inteligência Artificial possui um potencial extraordinário para reduzir barreiras enfrentadas por milhões de pessoas diariamente ao utilizar produtos digitais. 
+          </p>
+          <p class="section-paragraph text-muted">
+            O desafio desta edição consiste em idealizar e criar soluções inovadoras que utilizem a inteligência artificial para promover inclusão, autonomia, acessibilidade e igualdade digital.
+          </p>
+        </div>
+
+        <div class="tema-targets-container fade-in-up">
+          <h3 class="targets-title">A quem sua solução pode atender?</h3>
+          <div class="tags-grid">
+            <div class="tag-card">
+              <span class="tag-icon">👁️</span>
+              <span class="tag-label">Pessoas cegas</span>
+            </div>
+            <div class="tag-card">
+              <span class="tag-icon">👓</span>
+              <span class="tag-label">Baixa visão</span>
+            </div>
+            <div class="tag-card">
+              <span class="tag-icon">🧏</span>
+              <span class="tag-label">Pessoas surdas</span>
+            </div>
+            <div class="tag-card">
+              <span class="tag-icon">♿</span>
+              <span class="tag-label">Deficiência motora</span>
+            </div>
+            <div class="tag-card">
+              <span class="tag-icon">🧠</span>
+              <span class="tag-label">Deficiência intelectual</span>
+            </div>
+            <div class="tag-card">
+              <span class="tag-icon">🧩</span>
+              <span class="tag-label">Pessoas neurodivergentes</span>
+            </div>
+            <div class="tag-card">
+              <span class="tag-icon">🧓</span>
+              <span class="tag-label">Idosos</span>
+            </div>
+            <div class="tag-card">
+              <span class="tag-icon">🩹</span>
+              <span class="tag-label">Dificuldades temporárias</span>
+            </div>
+          </div>
+          <p class="tags-footer">
+            ⚠️ O foco principal da avaliação estará na <strong>experiência do usuário (UX)</strong>, na <strong>inclusão</strong> e no <strong>impacto social real</strong> gerado pela proposta.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- OBJETIVOS DO EVENTO -->
+    <section class="section objetivos-section" id="objetivos">
+      <div class="container">
+        <div class="text-center max-w-700 mx-auto fade-in-up">
+          <span class="section-badge">Pilares</span>
+          <h2 class="section-title">Nossos Objetivos</h2>
+          <p class="section-paragraph">Cinco direcionais guiam as propostas e soluções criadas durante o Ideathon.</p>
+        </div>
+
+        <div class="cards-grid grid grid-5-cols fade-in-up">
+          <!-- Card Inovação -->
+          <div class="objetivo-card">
+            <div class="obj-num">01</div>
+            <h3>Inovação</h3>
+            <p>Criar uma ideia criativa e inédita para resolver um problema de acessibilidade real.</p>
+          </div>
+          <!-- Card Inclusão -->
+          <div class="objetivo-card">
+            <div class="obj-num">02</div>
+            <h3>Inclusão</h3>
+            <p>Promover a verdadeira acessibilidade digital para públicos que enfrentam barreiras.</p>
+          </div>
+          <!-- Card Experiência -->
+          <div class="objetivo-card">
+            <div class="obj-num">03</div>
+            <h3>Experiência</h3>
+            <p>Melhorar drasticamente a experiência do usuário final, focando em usabilidade extrema.</p>
+          </div>
+          <!-- Card Impacto -->
+          <div class="objetivo-card">
+            <div class="obj-num">04</div>
+            <h3>Impacto</h3>
+            <p>Gerar benefícios reais, práticos e mensuráveis para a sociedade e seus usuários.</p>
+          </div>
+          <!-- Card Viabilidade -->
+          <div class="objetivo-card">
+            <div class="obj-num">05</div>
+            <h3>Viabilidade</h3>
+            <p>Apresentar uma solução que seja tecnicamente e operacionalmente viável para implementação futura.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- O QUE PODE SER DESENVOLVIDO -->
+    <section class="section entregaveis-section">
+      <div class="container">
+        <div class="text-center max-w-700 mx-auto fade-in-up">
+          <span class="section-badge badge-purple">Entregáveis</span>
+          <h2 class="section-title">O que pode ser desenvolvido?</h2>
+          <p class="section-paragraph">
+            Não se preocupe: você não é obrigado a construir um sistema completo ou ter um código 100% finalizado. Valorizamos a solução e a modelagem do problema.
+          </p>
+        </div>
+
+        <div class="grid grid-2-cols fade-in-up gap-xl">
+          <!-- Permitidos -->
+          <div class="entregavel-box allowed-box">
+            <h3 class="box-title flex align-center">
+              <svg class="box-title-icon text-success" viewBox="0 0 24 24" width="24" height="24">
+                <polyline points="20 6 9 17 4 12" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+              </svg>
+              Formatos Aceitos para Entrega
+            </h3>
+            <ul class="entregavel-list">
+              <li>
+                <strong>Protótipo no Figma:</strong> Mockups de alta fidelidade mostrando as telas da sua ideia.
+              </li>
+              <li>
+                <strong>Protótipo Navegável:</strong> Telas linkadas que mostrem o fluxo básico do usuário.
+              </li>
+              <li>
+                <strong>Landing Page:</strong> Página web explicativa demonstrando como a solução funciona.
+              </li>
+              <li>
+                <strong>Aplicativo Web ou Mobile:</strong> Um front-end simples que demonstre a experiência.
+              </li>
+              <li>
+                <strong>Mínimo Produto Viável (MVP):</strong> Um protótipo funcional inicial simplificado.
+              </li>
+              <li>
+                <strong>Apresentação em Slides:</strong> Estrutura conceitual detalhando o modelo de negócios e o fluxo.
+              </li>
+              <li>
+                <strong>Demonstração em Vídeo:</strong> Vídeo de até 3 minutos explicando ou demonstrando a ideia.
+              </li>
+            </ul>
+          </div>
+
+          <!-- O que NÃO é obrigatório -->
+          <div class="entregavel-box not-required-box">
+            <h3 class="box-title flex align-center">
+              <svg class="box-title-icon text-danger" viewBox="0 0 24 24" width="24" height="24">
+                <line x1="18" y1="6" x2="6" y2="18" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+                <line x1="6" y1="6" x2="18" y2="18" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+              </svg>
+              NÃO é Obrigatório Implementar
+            </h3>
+            <p class="box-subtitle">Sua equipe pode focar inteiramente na proposta conceitual e na interface. Ficam de fora:</p>
+            <div class="not-required-grid">
+              <div class="not-required-item">
+                <span class="icon-cross">❌</span> Backend robusto
+              </div>
+              <div class="not-required-item">
+                <span class="icon-cross">❌</span> Banco de dados
+              </div>
+              <div class="not-required-item">
+                <span class="icon-cross">❌</span> APIs complexas
+              </div>
+              <div class="not-required-item">
+                <span class="icon-cross">❌</span> Integrações externas
+              </div>
+              <div class="not-required-item">
+                <span class="icon-cross">❌</span> Modelos reais de IA treinados
+              </div>
+              <div class="not-required-item">
+                <span class="icon-cross">❌</span> Integrações com OpenAI/Gemini/Claude
+              </div>
+            </div>
+            <p class="not-required-note">
+              💡 <em>Caso a equipe queira integrar alguma API real de IA para enriquecer o protótipo, poderá fazê-lo, mas isso será considerado um diferencial e não um critério de desclassificação. A qualidade da ideia é o principal diferencial!</em>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CRITÉRIOS DE AVALIAÇÃO -->
+    <section class="section criterios-section" id="criterios">
+      <div class="container">
+        <div class="text-center max-w-700 mx-auto fade-in-up">
+          <span class="section-badge">Avaliação</span>
+          <h2 class="section-title">Critérios de Avaliação</h2>
+          <p class="section-paragraph">Nossos jurados analisarão os projetos com base em 5 critérios fundamentais:</p>
+        </div>
+
+        <div class="grid grid-5-cols gap-md fade-in-up">
+          <!-- Card 1 -->
+          <div class="criterio-card">
+            <div class="criterio-icon">💡</div>
+            <h3>Inovação</h3>
+            <p>Quão criativa, original e diferenciada é a solução em relação ao que já existe no mercado.</p>
+          </div>
+          <!-- Card 2 -->
+          <div class="criterio-card">
+            <div class="criterio-icon">♿</div>
+            <h3>Impacto em Acessibilidade</h3>
+            <p>O quanto a solução realmente quebra barreiras e facilita a vida digital do público-alvo escolhido.</p>
+          </div>
+          <!-- Card 3 -->
+          <div class="criterio-card">
+            <div class="criterio-icon">😊</div>
+            <h3>Experiência do Usuário (UX)</h3>
+            <p>A facilidade de uso, a clareza da interface, a empatia e a fluidez na interação do protótipo.</p>
+          </div>
+          <!-- Card 4 -->
+          <div class="criterio-card">
+            <div class="criterio-icon">🚀</div>
+            <h3>Viabilidade</h3>
+            <p>A possibilidade técnica, financeira e prática de transformar o protótipo em uma aplicação real no futuro.</p>
+          </div>
+          <!-- Card 5 -->
+          <div class="criterio-card">
+            <div class="criterio-icon">🎤</div>
+            <h3>Pitch</h3>
+            <p>A clareza, a objetividade, o engajamento e a qualidade na apresentação da ideia em até 3 minutos.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROGRAMAÇÃO -->
+    <section class="section timeline-section" id="programacao">
+      <div class="container">
+        <div class="text-center max-w-700 mx-auto fade-in-up">
+          <span class="section-badge badge-purple">Agenda</span>
+          <h2 class="section-title">Programação do Evento</h2>
+          <p class="section-paragraph">Fique atento aos horários das atividades para não perder nenhuma etapa importante.</p>
+        </div>
+
+        <div class="timeline fade-in-up">
+          <!-- Item 1 -->
+          <div class="timeline-item">
+            <div class="timeline-time">09:00 - 10:00</div>
+            <div class="timeline-icon">
+              <span class="icon-inner">☕</span>
+            </div>
+            <div class="timeline-content">
+              <h3>Coffee da Manhã & Credenciamento</h3>
+              <p>Chegue cedo, pegue seu crachá, tome um café reforçado e conheça os demais participantes do evento.</p>
+            </div>
+          </div>
+          <!-- Item 2 -->
+          <div class="timeline-item">
+            <div class="timeline-time">10:00 - 10:30</div>
+            <div class="timeline-icon">
+              <span class="icon-inner">📢</span>
+            </div>
+            <div class="timeline-content">
+              <h3>Apresentação do Desafio & Equipes</h3>
+              <p>Exposição detalhada das regras, abertura oficial e formação de equipes para quem veio sem time.</p>
+            </div>
+          </div>
+          <!-- Item 3 -->
+          <div class="timeline-item">
+            <div class="timeline-time">10:30 - 11:00</div>
+            <div class="timeline-icon">
+              <span class="icon-inner">🎤</span>
+            </div>
+            <div class="timeline-content">
+              <h3>Palestra 1: IA e Acessibilidade Prática</h3>
+              <p>Uma introdução rápida sobre técnicas de inteligência artificial aplicadas à experiência inclusiva.</p>
+            </div>
+          </div>
+          <!-- Item 4 -->
+          <div class="timeline-item">
+            <div class="timeline-time">11:00 - 12:00</div>
+            <div class="timeline-icon">
+              <span class="icon-inner">🛠️</span>
+            </div>
+            <div class="timeline-content">
+              <h3>Construção das Soluções</h3>
+              <p>Mão na massa! Hora de realizar o brainstorming, desenhar o escopo e dar início ao desenvolvimento.</p>
+            </div>
+          </div>
+          <!-- Item 5 -->
+          <div class="timeline-item">
+            <div class="timeline-time">12:00 - 13:30</div>
+            <div class="timeline-icon">
+              <span class="icon-inner">🍕</span>
+            </div>
+            <div class="timeline-content">
+              <h3>Intervalo para Almoço</h3>
+              <p>Pausa para recarregar as energias e continuar os debates de maneira descontraída.</p>
+            </div>
+          </div>
+          <!-- Item 6 -->
+          <div class="timeline-item">
+            <div class="timeline-time">13:30 - 14:50</div>
+            <div class="timeline-icon">
+              <span class="icon-inner">💻</span>
+            </div>
+            <div class="timeline-content">
+              <h3>Continuação do Desenvolvimento</h3>
+              <p>Foco na criação do protótipo, telas e refinamento da proposta com ajuda dos mentores.</p>
+            </div>
+          </div>
+          <!-- Item 7 -->
+          <div class="timeline-item">
+            <div class="timeline-time">14:50 - 15:00</div>
+            <div class="timeline-icon">
+              <span class="icon-inner">💡</span>
+            </div>
+            <div class="timeline-content">
+              <h3>Palestra 2: A Arte de um Pitch Matador</h3>
+              <p>Dicas valiosas para estruturar a sua apresentação final e conquistar os jurados.</p>
+            </div>
+          </div>
+          <!-- Item 8 -->
+          <div class="timeline-item">
+            <div class="timeline-time">15:00 - 16:00</div>
+            <div class="timeline-icon">
+              <span class="icon-inner">🔋</span>
+            </div>
+            <div class="timeline-content">
+              <h3>Coffee da Tarde + Ativação Red Bull</h3>
+              <p>Energia extra! Momento de integração, lanche e a tradicional ativação Red Bull para dar asas às ideias.</p>
+            </div>
+          </div>
+          <!-- Item 9 -->
+          <div class="timeline-item">
+            <div class="timeline-time">16:00 - 17:00</div>
+            <div class="timeline-icon">
+              <span class="icon-inner">🏁</span>
+            </div>
+            <div class="timeline-content">
+              <h3>Reta Final de Construção</h3>
+              <p>Últimos ajustes no protótipo, finalização do slide de pitch e preparação para as apresentações.</p>
+            </div>
+          </div>
+          <!-- Item 10 -->
+          <div class="timeline-item">
+            <div class="timeline-time">17:10 - 18:00</div>
+            <div class="timeline-icon">
+              <span class="icon-inner">🚀</span>
+            </div>
+            <div class="timeline-content">
+              <h3>Apresentações das Equipes</h3>
+              <p>Hora do show! Cada equipe terá 3 minutos para apresentar seu pitch e protótipo para os jurados.</p>
+            </div>
+          </div>
+          <!-- Item 11 -->
+          <div class="timeline-item">
+            <div class="timeline-time">18:00</div>
+            <div class="timeline-icon">
+              <span class="icon-inner">🏆</span>
+            </div>
+            <div class="timeline-content">
+              <h3>Resultado Final & Encerramento</h3>
+              <p>Premiação das equipes vencedoras e encerramento oficial do Ideathon RFEC 2026.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PATROCINADORES -->
+    <section class="section patrocinadores-section">
+      <div class="container text-center">
+        <span class="section-badge">Parceiros</span>
+        <h2 class="section-title">Patrocinadores & Apoio</h2>
+        <p class="section-paragraph max-w-700 mx-auto">
+          Empresas e marcas que acreditam na inovação tecnológica e apoiam a acessibilidade digital.
+        </p>
+
+        <div class="patrocinadores-grid fade-in-up">
+          <!-- Red Bull -->
+          <div class="patrocinador-card">
+            <div class="patrocinador-logo-wrapper">
+              <!-- SVG Red Bull Simplificado -->
+              <svg viewBox="0 0 120 40" width="110" height="36" class="sponsor-logo">
+                <path d="M15,20 C18,15 25,12 30,17 C32,19 35,23 37,20 C38,18 36,15 34,13 C27,8 15,12 10,18 Z" fill="#DA1A3A" />
+                <path d="M45,20 C42,15 35,12 30,17 C28,19 25,23 23,20 C22,18 24,15 26,13 C33,8 45,12 50,18 Z" fill="#DA1A3A" />
+                <circle cx="30" cy="18" r="7" fill="#F4EC11" />
+                <text x="56" y="24" font-family="'Inter', sans-serif" font-weight="900" font-size="13" fill="#15264C" letter-spacing="1">Red Bull</text>
+              </svg>
+            </div>
+            <span class="patrocinador-role">Energético Oficial</span>
+          </div>
+
+          <!-- HostGator -->
+          <div class="patrocinador-card">
+            <div class="patrocinador-logo-wrapper">
+              <span class="sponsor-placeholder-logo" style="color: #264A9F; font-size: 1.25rem;">🐊 HostGator</span>
+            </div>
+            <span class="patrocinador-role">Patrocínio Ouro</span>
+          </div>
+
+          <!-- FIAP -->
+          <div class="patrocinador-card">
+            <div class="patrocinador-logo-wrapper">
+              <span class="sponsor-placeholder-logo" style="color: #ED145B; font-size: 1.25rem; font-weight: 900;">FIAP</span>
+            </div>
+            <span class="patrocinador-role">Apoio Acadêmico</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ SECTION -->
+    <section class="section faq-section" id="faq">
+      <div class="container">
+        <div class="text-center max-w-700 mx-auto fade-in-up">
+          <span class="section-badge">Perguntas Frequentes</span>
+          <h2 class="section-title">Dúvidas Frequentes</h2>
+          <p class="section-paragraph">Tem alguma pergunta sobre o funcionamento do Ideathon? Encontre a resposta aqui.</p>
+        </div>
+
+        <div class="faq-container fade-in-up">
+          <!-- FAQ Item 1 -->
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>Quem pode participar?</span>
+              <svg class="faq-arrow" viewBox="0 0 24 24" width="24" height="24">
+                <polyline points="6 9 12 15 18 9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </button>
+            <div class="faq-answer">
+              <p>Qualquer pessoa interessada em inovação, design de experiência, desenvolvimento de software ou impacto social. Estudantes, profissionais e entusiastas de qualquer área são super bem-vindos.</p>
+            </div>
+          </div>
+
+          <!-- FAQ Item 2 -->
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>Preciso saber programar?</span>
+              <svg class="faq-arrow" viewBox="0 0 24 24" width="24" height="24">
+                <polyline points="6 9 12 15 18 9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </button>
+            <div class="faq-answer">
+              <p>Não! O evento aceita protótipos de baixa e alta fidelidade (como Figma), apresentações conceituais estruturadas, modelos de negócios e pitches. Habilidades de design, negócios e empatia são tão valiosas quanto a programação.</p>
+            </div>
+          </div>
+
+          <!-- FAQ Item 3 -->
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>Posso participar sozinho?</span>
+              <svg class="faq-arrow" viewBox="0 0 24 24" width="24" height="24">
+                <polyline points="6 9 12 15 18 9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </button>
+            <div class="faq-answer">
+              <p>O desenvolvimento deve ser feito em equipes. Se você não tem um time formado, não se preocupe: faremos uma dinâmica logo no início do evento para conectar pessoas e criar novos times.</p>
+            </div>
+          </div>
+
+          <!-- FAQ Item 4 -->
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>Como serão formadas as equipes?</span>
+              <svg class="faq-arrow" viewBox="0 0 24 24" width="24" height="24">
+                <polyline points="6 9 12 15 18 9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </button>
+            <div class="faq-answer">
+              <p>As equipes devem conter de 2 a 5 pessoas. Caso você já tenha amigos com quem deseja competir, basta se inscreverem e se organizarem juntos no dia. Se não, ajudaremos você a encontrar parceiros complementares.</p>
+            </div>
+          </div>
+
+          <!-- FAQ Item 5 -->
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>É obrigatório utilizar Inteligência Artificial real?</span>
+              <svg class="faq-arrow" viewBox="0 0 24 24" width="24" height="24">
+                <polyline points="6 9 12 15 18 9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </button>
+            <div class="faq-answer">
+              <p>Não. Você pode modelar a solução e explicar como a IA funcionaria por trás das telas (ex: processamento de linguagem natural, visão computacional, etc.), sem precisar integrar ou treinar modelos reais de IA.</p>
+            </div>
+          </div>
+
+          <!-- FAQ Item 6 -->
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>Posso apresentar apenas um protótipo?</span>
+              <svg class="faq-arrow" viewBox="0 0 24 24" width="24" height="24">
+                <polyline points="6 9 12 15 18 9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </button>
+            <div class="faq-answer">
+              <p>Sim! Um protótipo navegável no Figma ou em outra ferramenta de design, acompanhado de uma boa apresentação e um pitch claro do problema resolvido, atende perfeitamente a todos os requisitos de entrega.</p>
+            </div>
+          </div>
+
+          <!-- FAQ Item 7 -->
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>Como será a avaliação?</span>
+              <svg class="faq-arrow" viewBox="0 0 24 24" width="24" height="24">
+                <polyline points="6 9 12 15 18 9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </button>
+            <div class="faq-answer">
+              <p>Uma banca de jurados especialistas avaliará os entregáveis com foco em Inovação, Impacto em Acessibilidade, Experiência do Usuário (UX), Viabilidade Técnica e a qualidade do Pitch Final.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FORMULÁRIO DE INSCRIÇÃO -->
+    <section class="section form-section" id="inscricao">
+      <div class="container">
+        <div class="grid grid-2-cols gap-xl align-center">
+          <div class="form-info-content fade-in-up">
+            <span class="section-badge badge-purple">Inscreva-se</span>
+            <h2 class="section-title">Pronto para fazer a <span class="text-gradient">diferença</span>?</h2>
+            <p class="section-paragraph font-lg text-muted">
+              Preencha o formulário ao lado para garantir a sua vaga no Ideathon RFEC 2026. As vagas são limitadas!
+            </p>
+            <div class="form-features-list">
+              <div class="form-feature-item">
+                <div class="form-feature-icon">🚀</div>
+                <div>
+                  <h4>Vagas Limitadas</h4>
+                  <p>Inscrições gratuitas, mas com limite de participantes para melhor suporte de mentorias.</p>
+                </div>
+              </div>
+              <div class="form-feature-item">
+                <div class="form-feature-icon">📜</div>
+                <div>
+                  <h4>Certificado</h4>
+                  <p>Todos os participantes que entregarem a solução final receberão certificado de 10 horas complementares.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-card fade-in-up">
+            <h3 class="form-card-title">Ficha de Inscrição</h3>
+            <p class="form-card-subtitle">Inscreva-se individualmente. As equipes serão oficializadas no dia.</p>
+            
+            <div style="margin-top: 2rem; text-align: center;">
+              <a href="https://www.sympla.com.br" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-block btn-lg" style="justify-content: center;">
+                Inscreva-se no Sympla
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <svg class="logo-svg footer-logo" viewBox="0 0 100 35" width="100" height="35">
+            <path d="M10,25 L10,5 L22,5 C26,5 29,7 29,11 C29,14 27,16 24,17 L30,25 L23,25 L18,17 L15,17 L15,25 Z M15,13 L21,13 C23,13 24,12 24,11 C24,10 23,9 21,9 L15,9 Z" fill="#FFFFFF" />
+            <path d="M35,25 L35,5 L48,5 L48,9 L40,9 L40,13 L47,13 L47,17 L40,17 L40,25 Z" fill="#FFFFFF" />
+            <path d="M62,25 C56,25 52,21 52,15 C52,9 56,5 62,5 C67,5 71,8 72,13 L67,14 C66,11 64,9 62,9 C59,9 57,11 57,15 C57,19 59,21 62,21 C64,21 66,19 67,16 L72,17 C71,22 67,25 62,25 Z" fill="#FFFFFF" />
+            <text x="75" y="21" font-family="sans-serif" font-size="12" font-weight="bold" fill="#FFFFFF">RFEC</text>
+          </svg>
+          <p class="footer-desc">
+            Buscando unir Inteligência Artificial e empatia para tornar o ecossistema digital acessível para todas as pessoas.
+          </p>
+        </div>
+        <div class="footer-links-group">
+          <h4>Navegação</h4>
+          <ul class="footer-links">
+            <li><a href="#sobre">Sobre o evento</a></li>
+            <li><a href="#tema">Tema e públicos</a></li>
+            <li><a href="#objetivos">Objetivos</a></li>
+            <li><a href="#criterios">Critérios de Avaliação</a></li>
+            <li><a href="#programacao">Programação completa</a></li>
+          </ul>
+        </div>
+        <div class="footer-socials-group">
+          <h4>Redes Sociais & Contato</h4>
+          <div class="footer-social-icons">
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="social-icon">
+              <!-- Instagram SVG Icon -->
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+              </svg>
+            </a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="social-icon">
+              <!-- LinkedIn SVG Icon -->
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+                <rect x="2" y="9" width="4" height="12"/>
+                <circle cx="4" cy="4" r="2"/>
+              </svg>
+            </a>
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="social-icon">
+              <!-- GitHub SVG Icon -->
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+              </svg>
+            </a>
+          </div>
+          <p class="footer-email">
+            ✉️ <a href="mailto:contato@rfec.com.br">contato@rfec.com.br</a>
+          </p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 RFEC. Todos os direitos reservados. Feito com ❤️ para promover acessibilidade digital.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
